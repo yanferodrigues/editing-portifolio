@@ -46,9 +46,9 @@ window.PORTFOLIO = {
   talkingHead: {
     /* LONG FORM — aparecem um embaixo do outro */
     longForm: [
-      { url: "https://youtu.be/dOsABT48i40?si=Jrl-SeR0zOzCeNB_", title: "", thumbnail: "" },
-      { url: "", title: "", thumbnail: "" },
-      { url: "", title: "", thumbnail: "" }
+      { url: "https://youtu.be/h1Lukmjx_7U?si=QKQN284EcStQxnvg", title: "", thumbnail: "" },
+      { url: "https://youtu.be/D2GdI0Pd-nU?si=s26h4_00kCxiANpC", title: "", thumbnail: "" },
+      { url: "https://youtu.be/gVzIg3bpD1I?si=Bn_8CHFiVy2jsTRg", title: "", thumbnail: "" }
     ],
 
     /* SHORTS — aparecem um ao lado do outro */
