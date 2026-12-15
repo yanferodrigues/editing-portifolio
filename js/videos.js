@@ -44,18 +44,17 @@ window.PORTFOLIO = {
   /* ===================== PÁGINA TALKING HEAD (/talking-head) =====================
      Linhas com url "" ficam escondidas: é só colar os links entre as aspas. */
   talkingHead: {
+     /* SHORTS — aparecem um ao lado do outro */
+    shorts: [
+      { url: "https://youtu.be/8qvu_giiauw?si=RGJK8eTovUdKx6dL", title: "", thumbnail: "" },
+      { url: "https://youtu.be/w-ekAR_6lVk?si=a1FbiC4zXWoKvFjg", title: "", thumbnail: "" },
+      { url: "", title: "", thumbnail: "" }
+    ],
     /* LONG FORM — aparecem um embaixo do outro */
     longForm: [
-      { url: "https://youtu.be/h1Lukmjx_7U?si=QKQN284EcStQxnvg", title: "", thumbnail: "" },
+      { url: "", title: "", thumbnail: "" },
       { url: "https://youtu.be/D2GdI0Pd-nU?si=s26h4_00kCxiANpC", title: "", thumbnail: "" },
       { url: "https://youtu.be/gVzIg3bpD1I?si=Bn_8CHFiVy2jsTRg", title: "", thumbnail: "" }
     ],
-
-    /* SHORTS — aparecem um ao lado do outro */
-    shorts: [
-      { url: "", title: "", thumbnail: "" },
-      { url: "", title: "", thumbnail: "" },
-      { url: "", title: "", thumbnail: "" }
-    ]
   }
 };
