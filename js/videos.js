@@ -47,7 +47,7 @@ window.PORTFOLIO = {
      /* SHORTS — aparecem um ao lado do outro */
     shorts: [
       { url: "https://youtu.be/8qvu_giiauw?si=RGJK8eTovUdKx6dL", title: "", thumbnail: "" },
-      { url: "https://youtu.be/w-ekAR_6lVk?si=a1FbiC4zXWoKvFjg", title: "", thumbnail: "" },
+      { url: "https://youtu.be/bfpLnyobxEg?si=VXB3VLwPW9hxSKNk", title: "", thumbnail: "" },
       { url: "", title: "", thumbnail: "" }
     ],
     /* LONG FORM — aparecem um embaixo do outro */
