@@ -148,14 +148,9 @@
 .shorts__track {
   --gap: clamp(14px, 2vw, 28px);
   display: flex;
+  flex-wrap: wrap; /* 4th short onward stacks in new rows (desktop) */
   gap: var(--gap);
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory;
 }
-.shorts__track::-webkit-scrollbar { display: none; }
 .short-card { flex: 0 0 calc((100% - 2 * var(--gap)) / 3); min-width: 0; scroll-snap-align: start; }
 .short-card__media { aspect-ratio: 9 / 16; transition: opacity 0.6s var(--ease); }
 
@@ -345,10 +340,17 @@
 @media (max-width: 720px) {
   :root { --header-h: 64px; }
   .shorts__track {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
     margin-inline: calc(-1 * var(--gutter));
     padding-inline: var(--gutter);
     scroll-padding-inline: var(--gutter);
   }
+  .shorts__track::-webkit-scrollbar { display: none; }
   .short-card { flex-basis: 68vw; }
   .mail-link { max-width: 100%; font-size: min(24px, 5.6vw); gap: 10px; overflow-wrap: anywhere; }
   .socials { grid-template-columns: 1fr; }
