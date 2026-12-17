@@ -49,6 +49,7 @@ window.PORTFOLIO = {
       { url: "https://youtu.be/8qvu_giiauw?si=RGJK8eTovUdKx6dL", title: "", thumbnail: "" },
       { url: "https://youtu.be/GRpX3gQ9DnA?si=g0erW767NYkI2X3J", title: "", thumbnail: "" },
       { url: "https://youtu.be/bfpLnyobxEg?si=VXB3VLwPW9hxSKNk", title: "", thumbnail: "" },
+      { url: "https://youtu.be/7rM0sS__6PY?si=f6t-Y88KzlWPOACO", title: "", thumbnail: "" },
       
     ],
     /* LONG FORM — aparecem um embaixo do outro */
